@@ -3,7 +3,9 @@
 Un juego en castellano para peques de unos 5 años: el camaleón tiene hambre de un color. Corre por la casa,
 busca algo de ese color y enséñaselo a la cámara.
 
-![La pantalla de inicio: una mano ofrece una hoja y el camaleón la mira](docs/screenshots/titulo.jpg)
+[![La pantalla de inicio: una mano ofrece una hoja y el camaleón la mira](docs/screenshots/titulo.jpg)](https://softcodingforyou.github.io/hungry-chameleon/)
+
+**[▶ Jugar ahora](https://softcodingforyou.github.io/hungry-chameleon/)**: gratis, en el navegador del ordenador, la tableta o el teléfono. Sin instalar nada.
 
 | La lengua atrapa el color | La selva despierta |
 |---|---|

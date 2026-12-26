@@ -102,8 +102,8 @@ worth reading. Read it, copy from it, but don't change it from here.
 - `npm install` · `npm run dev` · `npm run build` · `npm run preview` · `npm test` · `npm run typecheck`
 - `npm run dev:movil` serves https on the home network, to try the game on a phone or tablet: open the
   "Network" address it prints and accept the warning about the self-made certificate.
-- `.github/workflows/deploy.yml` publishes to GitHub Pages on every push to `main`, as in Vozimón (the
-  repository needs Settings → Pages → Source: GitHub Actions once).
+- `.github/workflows/deploy.yml` tests, builds and publishes to GitHub Pages on every push to `main`:
+  https://softcodingforyou.github.io/hungry-chameleon/ (Settings → Pages → Source is set to GitHub Actions).
 
 ## Architecture (src/)
 
